@@ -1,0 +1,241 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.153,
+          30.267
+        ]
+      },
+      "properties": {
+        "name_ru": "Ханчжоу",
+        "name_zh": "杭州",
+        "pinyin": "Hángzhōu",
+        "name_en": "Hangzhou",
+        "region": "Zhejiang",
+        "tea_ids": [
+          "xihu-longjing",
+          "jiuqu-hongmei"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/sihu-lunczin",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Hangzhou"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3376,
+          29.7149
+        ]
+      },
+      "properties": {
+        "name_ru": "Хуаншань",
+        "name_zh": "黄山",
+        "pinyin": "Huángshān",
+        "name_en": "Huangshan City",
+        "region": "Anhui",
+        "tea_ids": [
+          "huangshan-maofeng",
+          "taiping-houkui"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/tovar-62",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Huangshan_City"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.0415,
+          30.01
+        ]
+      },
+      "properties": {
+        "name_ru": "Яань",
+        "name_zh": "雅安",
+        "pinyin": "Yǎ’ān",
+        "name_en": "Ya'an",
+        "region": "Sichuan",
+        "tea_ids": [
+          "mengding-ganlu",
+          "mengding-huangya",
+          "mengding-queshe"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/mendin-guan-lu-ferm",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Ya%27an"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2,
+          27.2
+        ]
+      },
+      "properties": {
+        "name_ru": "Фудин",
+        "name_zh": "福鼎",
+        "pinyin": "Fúdǐng",
+        "name_en": "Fuding",
+        "region": "Fujian",
+        "tea_ids": [
+          "baihao-yinzhen"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/baj-hao-in-chzhen",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Fuding"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0353,
+          27.7564
+        ]
+      },
+      "properties": {
+        "name_ru": "Уишань",
+        "name_zh": "武夷山",
+        "pinyin": "Wǔyíshān",
+        "name_en": "Wuyishan",
+        "region": "Fujian",
+        "tea_ids": [
+          "da-hong-pao",
+          "tie-luohan",
+          "wuyi-queshe",
+          "wuyi-qilan",
+          "wuyi-rougui",
+          "bai-jiguan",
+          "wuyi-shuixian",
+          "wuyi-baxian",
+          "bantianyao",
+          "wuyi-jinguanyin"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/da-hun-pao-premium",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Wuyishan,_Fujian"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.183,
+          25.05
+        ]
+      },
+      "properties": {
+        "name_ru": "Аньси",
+        "name_zh": "安溪",
+        "pinyin": "Ānxī",
+        "name_en": "Anxi County",
+        "region": "Fujian",
+        "tea_ids": [
+          "xiping-tieguanyin",
+          "benshan",
+          "maoxie"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/te-guan-in",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Anxi_County"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.622,
+          23.658
+        ]
+      },
+      "properties": {
+        "name_ru": "Чаочжоу",
+        "name_zh": "潮州",
+        "pinyin": "Cháozhōu",
+        "name_en": "Chaozhou",
+        "region": "Guangdong",
+        "tea_ids": [
+          "yashixiang-dancong"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/ya-shi-syan-dan-cun-aromat-utinogo-pometa",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Chaozhou"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.815,
+          31.36
+        ]
+      },
+      "properties": {
+        "name_ru": "Исин",
+        "name_zh": "宜兴",
+        "pinyin": "Yíxīng",
+        "name_en": "Yixing",
+        "region": "Jiangsu",
+        "tea_ids": [
+          "yixing-hongcha"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/isin-khun-cha-fermerskiy",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Yixing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.928,
+          24.58
+        ]
+      },
+      "properties": {
+        "name_ru": "Фэнцин",
+        "name_zh": "凤庆",
+        "pinyin": "Fèngqìng",
+        "name_en": "Fengqing County",
+        "region": "Yunnan",
+        "tea_ids": [
+          "yesheng-baicha",
+          "zhongguo-hong"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/e-shen-baj-cha-iz-fencina",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Fengqing_County"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.279,
+          23.4767
+        ]
+      },
+      "properties": {
+        "name_ru": "Учжоу",
+        "name_zh": "梧州",
+        "pinyin": "Wúzhōu",
+        "name_en": "Wuzhou",
+        "region": "Guangxi",
+        "tea_ids": [
+          "liubaocha"
+        ],
+        "source": "https://goldenmonkeytea.ru/product/guansi-lyu-bao-6166-chzhun-cha",
+        "coordinate_source": "https://en.wikipedia.org/wiki/Wuzhou"
+      }
+    }
+  ]
+}

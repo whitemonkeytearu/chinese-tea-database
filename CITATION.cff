@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite this dataset and the source of the individual record."
+title: "Chinese Tea and Yixing Teapots / Китайский чай и исинская керамика"
+authors:
+  - name: "Golden Monkey Tea (Золотая Обезьяна)"
+    website: "https://goldenmonkeytea.ru/"
+version: "1.0.0"
+date-released: 2026-12-15
+url: "https://github.com/whitemonkeytearu/chinese-tea-database"
+keywords:
+  - Chinese tea
+  - Yixing
+  - brewing
+  - pinyin
+  - чай

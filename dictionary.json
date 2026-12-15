@@ -1,0 +1,802 @@
+[
+  {
+    "kind": "tea",
+    "name_ru": "Сиху Лунцзин",
+    "name_zh": "西湖龙井",
+    "pinyin": "Xīhú Lóngjǐng",
+    "name_en": "West Lake Dragon Well",
+    "source": "https://goldenmonkeytea.ru/product/sihu-lunczin"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Би Ло Чунь",
+    "name_zh": "碧螺春",
+    "pinyin": "Bìluóchūn",
+    "name_en": "Bi Luo Chun",
+    "source": "https://goldenmonkeytea.ru/product/bi-lo-chun"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Эмэйшань Чжу Е Цин",
+    "name_zh": "峨眉山竹叶青",
+    "pinyin": "Éméishān Zhúyèqīng",
+    "name_en": "Emeishan Zhu Ye Qing",
+    "source": "https://goldenmonkeytea.ru/product/emejshan-chzhuecin"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Хуаншань Маофэн",
+    "name_zh": "黄山毛峰",
+    "pinyin": "Huángshān Máofēng",
+    "name_en": "Huangshan Mao Feng",
+    "source": "https://goldenmonkeytea.ru/product/tovar-62"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Тай Пин Хоу Куй",
+    "name_zh": "太平猴魁",
+    "pinyin": "Tàipíng Hóukuí",
+    "name_en": "Tai Ping Hou Kui",
+    "source": "https://goldenmonkeytea.ru/product/tovar-70"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Аньцзи Бай Ча",
+    "name_zh": "安吉白茶",
+    "pinyin": "Ānjí Báichá",
+    "name_en": "Anji Bai Cha",
+    "source": "https://goldenmonkeytea.ru/product/anczy-baj-cha"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Мэндин Гань Лу",
+    "name_zh": "蒙顶甘露",
+    "pinyin": "Méngdǐng Gānlù",
+    "name_en": "Mengding Gan Lu",
+    "source": "https://goldenmonkeytea.ru/product/mendin-guan-lu-ferm"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Люань Гуапянь",
+    "name_zh": "六安瓜片",
+    "pinyin": "Lù’ān Guāpiàn",
+    "name_en": "Lu’an Gua Pian",
+    "source": "https://goldenmonkeytea.ru/product/luan-guapian"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Мэндин Цюэ Шэ",
+    "name_zh": "蒙顶雀舌",
+    "pinyin": "Méngdǐng Quèshé",
+    "name_en": "Mengding Que She",
+    "source": "https://goldenmonkeytea.ru/product/mendin-cjue-she"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Мэндин Хуан Я",
+    "name_zh": "蒙顶黄芽",
+    "pinyin": "Méngdǐng Huángyá",
+    "name_en": "Mengding Huang Ya",
+    "source": "https://goldenmonkeytea.ru/product/mendin-huan-ya"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Цзюнь Шань Инь Чжэнь",
+    "name_zh": "君山银针",
+    "pinyin": "Jūnshān Yínzhēn",
+    "name_en": "Junshan Silver Needle",
+    "source": "https://goldenmonkeytea.ru/product/czjun-shan-in-chzhen"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Бай Хао Инь Чжэнь",
+    "name_zh": "白毫银针",
+    "pinyin": "Báiháo Yínzhēn",
+    "name_en": "White Hair Silver Needle",
+    "source": "https://goldenmonkeytea.ru/product/baj-hao-in-chzhen"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Шоу Мэй",
+    "name_zh": "寿眉",
+    "pinyin": "Shòuméi",
+    "name_en": "Shou Mei",
+    "source": "https://goldenmonkeytea.ru/product/shou-mej-so-staryh-derevev-200g"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Бай Му Дань",
+    "name_zh": "白牡丹",
+    "pinyin": "Bái Mǔdān",
+    "name_en": "White Peony",
+    "source": "https://goldenmonkeytea.ru/product/baj-mu-dan-standart"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Юэ Гуан Бай",
+    "name_zh": "月光白",
+    "pinyin": "Yuèguāngbái",
+    "name_en": "Moonlight White",
+    "source": "https://goldenmonkeytea.ru/product/jue-guan-baj-2"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Гун Мэй",
+    "name_zh": "贡眉",
+    "pinyin": "Gòngméi",
+    "name_en": "Gong Mei",
+    "source": "https://goldenmonkeytea.ru/product/gun-mej-shariki-2019"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Е Шэн Бай Ча",
+    "name_zh": "野生白茶",
+    "pinyin": "Yěshēng Báichá",
+    "name_en": "Wild White Tea",
+    "source": "https://goldenmonkeytea.ru/product/e-shen-baj-cha-iz-fencina"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Цзинь Цзюнь Мэй",
+    "name_zh": "金骏眉",
+    "pinyin": "Jīn Jùn Méi",
+    "name_en": "Jin Jun Mei",
+    "source": "https://goldenmonkeytea.ru/product/czin-czjun-mej-ferm"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Дянь Хун Цзинь Хао",
+    "name_zh": "滇红金毫",
+    "pinyin": "Diānhóng Jīnháo",
+    "name_en": "Dian Hong Jin Hao",
+    "source": "https://goldenmonkeytea.ru/product/czin-hao-dyan-hun-fermerskij"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Дянь Хун Да Я Цзинь Чжэнь",
+    "name_zh": "滇红大芽金针",
+    "pinyin": "Diānhóng Dàyá Jīnzhēn",
+    "name_en": "Dian Hong Da Ya Jin Zhen",
+    "source": "https://goldenmonkeytea.ru/product/dyan-hun-da-ya-czin-chzhen"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Хун Цзинь Ло",
+    "name_zh": "红金螺",
+    "pinyin": "Hóng Jīnluó",
+    "name_en": "Hong Jin Luo",
+    "source": "https://goldenmonkeytea.ru/product/hun-czin-lo-fermerskij"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Индэ Хун Ча",
+    "name_zh": "英德红茶",
+    "pinyin": "Yīngdé Hóngchá",
+    "name_en": "Yingde Black Tea",
+    "source": "https://goldenmonkeytea.ru/product/inde-hun-cha-guandunskij-krasnyj-chaj-iz-inde"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Исин Хун Ча",
+    "name_zh": "宜兴红茶",
+    "pinyin": "Yíxīng Hóngchá",
+    "name_en": "Yixing Black Tea",
+    "source": "https://goldenmonkeytea.ru/product/isin-khun-cha-fermerskiy"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Цимэнь Хун Ча",
+    "name_zh": "祁门红茶",
+    "pinyin": "Qímén Hóngchá",
+    "name_en": "Keemun Black Tea",
+    "source": "https://goldenmonkeytea.ru/product/tsimen-khun-cha-fermerskiy-ot-li-tsan-tin"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Чжэн Шань Сяо Чжун",
+    "name_zh": "正山小种",
+    "pinyin": "Zhèngshān Xiǎozhǒng",
+    "name_en": "Zheng Shan Xiao Zhong",
+    "source": "https://goldenmonkeytea.ru/product/chzhen-shan-syao-chzhun-fermerskij"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Дянь Хун Сун Чжэнь",
+    "name_zh": "滇红松针",
+    "pinyin": "Diānhóng Sōngzhēn",
+    "name_en": "Dian Hong Pine Needle",
+    "source": "https://goldenmonkeytea.ru/product/dyan-hun-sun-chzhen"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Цзю Цюй Хун Мэй",
+    "name_zh": "九曲红梅",
+    "pinyin": "Jiǔqū Hóngméi",
+    "name_en": "Jiu Qu Hong Mei",
+    "source": "https://goldenmonkeytea.ru/product/lunczin-hun-cha-cju-hun-mej-ot-li-yan-hon"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Чжун Го Хун",
+    "name_zh": "中国红",
+    "pinyin": "Zhōngguó Hóng",
+    "name_en": "Zhong Guo Hong",
+    "source": "https://goldenmonkeytea.ru/product/chzhun-go-hun-krasnyj-kitaj-iz-fencina"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Сипин Те Гуань Инь",
+    "name_zh": "西坪铁观音",
+    "pinyin": "Xīpíng Tiěguānyīn",
+    "name_en": "Xiping Tie Guan Yin",
+    "source": "https://goldenmonkeytea.ru/product/te-guan-in"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Хуан Цзинь Гуй",
+    "name_zh": "黄金桂",
+    "pinyin": "Huángjīnguì",
+    "name_en": "Huang Jin Gui",
+    "source": "https://goldenmonkeytea.ru/product/huan-czin-guj"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Бэнь Шань",
+    "name_zh": "本山",
+    "pinyin": "Běnshān",
+    "name_en": "Ben Shan",
+    "source": "https://goldenmonkeytea.ru/product/ben-shan-iz-ansi"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Мао Се",
+    "name_zh": "毛蟹",
+    "pinyin": "Máoxiè",
+    "name_en": "Mao Xie",
+    "source": "https://goldenmonkeytea.ru/product/mao-se"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Фэн Хуан Дань Цун",
+    "name_zh": "凤凰单丛",
+    "pinyin": "Fènghuáng Dāncóng",
+    "name_en": "Phoenix Dan Cong",
+    "source": "https://goldenmonkeytea.ru/product/fen-huan-dan-cun"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Юй Лань Сян Дань Цун",
+    "name_zh": "玉兰香单丛",
+    "pinyin": "Yùlánxiāng Dāncóng",
+    "name_en": "Yu Lan Xiang Dan Cong",
+    "source": "https://goldenmonkeytea.ru/product/juj-lan-syan-dan-cun-aromat-magnolii"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Ми Лань Сян Дань Цун",
+    "name_zh": "蜜兰香单丛",
+    "pinyin": "Mìlánxiāng Dāncóng",
+    "name_en": "Mi Lan Xiang Dan Cong",
+    "source": "https://goldenmonkeytea.ru/product/mi-lan-syan-dan-cun-aromat-medovoj-orhidei"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Я Ши Сян Дань Цун",
+    "name_zh": "鸭屎香单丛",
+    "pinyin": "Yāshǐxiāng Dāncóng",
+    "name_en": "Ya Shi Xiang Dan Cong",
+    "source": "https://goldenmonkeytea.ru/product/ya-shi-syan-dan-cun-aromat-utinogo-pometa"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Чжи Лань Сян Дань Цун",
+    "name_zh": "芝兰香单丛",
+    "pinyin": "Zhīlánxiāng Dāncóng",
+    "name_en": "Zhi Lan Xiang Dan Cong",
+    "source": "https://goldenmonkeytea.ru/product/chzhi-lan-syan-dan-cun"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Да Хун Пао",
+    "name_zh": "大红袍",
+    "pinyin": "Dà Hóng Páo",
+    "name_en": "Da Hong Pao",
+    "source": "https://goldenmonkeytea.ru/product/da-hun-pao-premium"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Те Ло Хань",
+    "name_zh": "铁罗汉",
+    "pinyin": "Tiě Luóhàn",
+    "name_en": "Tie Luo Han",
+    "source": "https://goldenmonkeytea.ru/product/te-lo-khan"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Цюэ Шэ",
+    "name_zh": "武夷雀舌",
+    "pinyin": "Wǔyí Quèshé",
+    "name_en": "Wuyi Que She",
+    "source": "https://goldenmonkeytea.ru/product/ui-tsyue-she"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Ци Лань",
+    "name_zh": "武夷奇兰",
+    "pinyin": "Wǔyí Qílán",
+    "name_en": "Wuyi Qi Lan",
+    "source": "https://goldenmonkeytea.ru/product/ci-lan"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Жоу Гуй",
+    "name_zh": "武夷肉桂",
+    "pinyin": "Wǔyí Ròuguì",
+    "name_en": "Wuyi Rou Gui",
+    "source": "https://goldenmonkeytea.ru/product/zhou-guj"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Бай Цзи Гуань",
+    "name_zh": "白鸡冠",
+    "pinyin": "Bái Jīguān",
+    "name_en": "Bai Ji Guan",
+    "source": "https://goldenmonkeytea.ru/product/baj-czy-guan-fermerskij"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Шуй Сянь",
+    "name_zh": "武夷水仙",
+    "pinyin": "Wǔyí Shuǐxiān",
+    "name_en": "Wuyi Shui Xian",
+    "source": "https://goldenmonkeytea.ru/product/ui-shuj-syan"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Ба Сянь",
+    "name_zh": "武夷八仙",
+    "pinyin": "Wǔyí Bāxiān",
+    "name_en": "Wuyi Ba Xian",
+    "source": "https://goldenmonkeytea.ru/product/ui-ba-syan"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Бань Тянь Яо",
+    "name_zh": "半天妖",
+    "pinyin": "Bàntiānyāo",
+    "name_en": "Ban Tian Yao",
+    "source": "https://goldenmonkeytea.ru/product/ban-tyan-yao"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Уи Цзинь Гуань Инь",
+    "name_zh": "武夷金观音",
+    "pinyin": "Wǔyí Jīnguānyīn",
+    "name_en": "Wuyi Jin Guan Yin",
+    "source": "https://goldenmonkeytea.ru/product/tszin-guan-in"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Ань Ча",
+    "name_zh": "安茶",
+    "pinyin": "Ānchá",
+    "name_en": "An Cha",
+    "source": "https://goldenmonkeytea.ru/product/an-cha-khey-cha-iz-ankhoy"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Лю Бао Ча",
+    "name_zh": "六堡茶",
+    "pinyin": "Liùbǎochá",
+    "name_en": "Liu Bao Tea",
+    "source": "https://goldenmonkeytea.ru/product/guansi-lyu-bao-6166-chzhun-cha"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Аньхуа Фу Чжуань",
+    "name_zh": "安化茯砖",
+    "pinyin": "Ānhuà Fúzhuān",
+    "name_en": "Anhua Fu Brick Tea",
+    "source": "https://goldenmonkeytea.ru/product/khunan-khey-cha-ankhua-fu-chzhuan"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Гунтин Шу Пуэр",
+    "name_zh": "宫廷熟普洱",
+    "pinyin": "Gōngtíng Shú Pǔ’ěr",
+    "name_en": "Gong Ting Ripe Pu-erh",
+    "source": "https://goldenmonkeytea.ru/product/guntin-shu-puer-fabrika-junde-lu-e-chun"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Да Сюэ Шань Шэн Пуэр",
+    "name_zh": "大雪山生普洱茶",
+    "pinyin": "Dàxuěshān Shēng Pǔ’ěrchá",
+    "name_en": "Da Xue Shan Raw Pu-erh",
+    "source": "https://goldenmonkeytea.ru/product/da-sjue-shan-shen-puer-2019g-junde-lu-e-chun"
+  },
+  {
+    "kind": "tea",
+    "name_ru": "Сигуй Шэн Пуэр",
+    "name_zh": "昔归生普洱茶",
+    "pinyin": "Xīguī Shēng Pǔ’ěrchá",
+    "name_en": "Xigui Raw Pu-erh",
+    "source": "https://goldenmonkeytea.ru/product/shen-s-200-letnego-dereva-iz-siguj-2017g-357g"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Чжэцзян",
+    "name_zh": "浙江",
+    "pinyin": "Zhèjiāng",
+    "name_en": "Zhejiang",
+    "source": "https://goldenmonkeytea.ru/product/sihu-lunczin"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Сычуань",
+    "name_zh": "四川",
+    "pinyin": "Sìchuān",
+    "name_en": "Sichuan",
+    "source": "https://goldenmonkeytea.ru/product/bi-lo-chun"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Аньхой",
+    "name_zh": "安徽",
+    "pinyin": "Ānhuī",
+    "name_en": "Anhui",
+    "source": "https://goldenmonkeytea.ru/product/luan-guapian"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Хунань",
+    "name_zh": "湖南",
+    "pinyin": "Húnán",
+    "name_en": "Hunan",
+    "source": "https://goldenmonkeytea.ru/product/czjun-shan-in-chzhen"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Фуцзянь",
+    "name_zh": "福建",
+    "pinyin": "Fújiàn",
+    "name_en": "Fujian",
+    "source": "https://goldenmonkeytea.ru/product/czin-czjun-mej-ferm"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Юньнань",
+    "name_zh": "云南",
+    "pinyin": "Yúnnán",
+    "name_en": "Yunnan",
+    "source": "https://goldenmonkeytea.ru/product/shou-mej-so-staryh-derevev-200g"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Гуандун",
+    "name_zh": "广东",
+    "pinyin": "Guǎngdōng",
+    "name_en": "Guangdong",
+    "source": "https://goldenmonkeytea.ru/product/inde-hun-cha-guandunskij-krasnyj-chaj-iz-inde"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Цзянсу",
+    "name_zh": "江苏",
+    "pinyin": "Jiāngsū",
+    "name_en": "Jiangsu",
+    "source": "https://goldenmonkeytea.ru/product/isin-khun-cha-fermerskiy"
+  },
+  {
+    "kind": "region",
+    "name_ru": "Гуанси",
+    "name_zh": "广西",
+    "pinyin": "Guǎngxī",
+    "name_en": "Guangxi",
+    "source": "https://goldenmonkeytea.ru/product/guansi-lyu-bao-6166-chzhun-cha"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Зелёный чай",
+    "name_zh": "绿茶",
+    "pinyin": "lǜchá",
+    "name_en": "green tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/green"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Жёлтый чай",
+    "name_zh": "黄茶",
+    "pinyin": "huángchá",
+    "name_en": "yellow tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/white"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Белый чай",
+    "name_zh": "白茶",
+    "pinyin": "báichá",
+    "name_en": "white tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/white"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Улун",
+    "name_zh": "乌龙茶",
+    "pinyin": "wūlóngchá",
+    "name_en": "oolong",
+    "source": "https://goldenmonkeytea.ru/live/wiki/oolong"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Красный чай",
+    "name_zh": "红茶",
+    "pinyin": "hóngchá",
+    "name_en": "black tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/red"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Хэй ча",
+    "name_zh": "黑茶",
+    "pinyin": "hēichá",
+    "name_en": "dark tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/heicha"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Пуэр",
+    "name_zh": "普洱茶",
+    "pinyin": "pǔ’ěrchá",
+    "name_en": "pu-erh",
+    "source": "https://goldenmonkeytea.ru/live/wiki/puer"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Шэн пуэр",
+    "name_zh": "生普洱茶",
+    "pinyin": "shēng pǔ’ěrchá",
+    "name_en": "raw pu-erh",
+    "source": "https://goldenmonkeytea.ru/live/shen-vs-shu"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Шу пуэр",
+    "name_zh": "熟普洱茶",
+    "pinyin": "shú pǔ’ěrchá",
+    "name_en": "ripe pu-erh",
+    "source": "https://goldenmonkeytea.ru/live/shen-vs-shu"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Лао ча",
+    "name_zh": "老茶",
+    "pinyin": "lǎochá",
+    "name_en": "aged tea",
+    "source": "https://goldenmonkeytea.ru/live/wiki/laocha"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Уишаньский утёсный чай",
+    "name_zh": "武夷岩茶",
+    "pinyin": "Wǔyí yánchá",
+    "name_en": "Wuyi rock tea",
+    "source": "https://goldenmonkeytea.ru/product/da-hun-pao-premium"
+  },
+  {
+    "kind": "class",
+    "name_ru": "Дань цун",
+    "name_zh": "单丛",
+    "pinyin": "dāncóng",
+    "name_en": "single bush",
+    "source": "https://goldenmonkeytea.ru/product/mi-lan-syan-dan-cun-aromat-medovoj-orhidei"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Гайвань",
+    "name_zh": "盖碗",
+    "pinyin": "gàiwǎn",
+    "name_en": "lidded bowl",
+    "source": "https://goldenmonkeytea.ru/live/wiki/gaivani"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Чайник",
+    "name_zh": "茶壶",
+    "pinyin": "cháhú",
+    "name_en": "teapot",
+    "source": "https://goldenmonkeytea.ru/live/wiki/kettles"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Чашка для чая",
+    "name_zh": "茶杯",
+    "pinyin": "chábēi",
+    "name_en": "teacup",
+    "source": "https://goldenmonkeytea.ru/live/wiki/phials"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Чахай",
+    "name_zh": "茶海",
+    "pinyin": "cháhǎi",
+    "name_en": "serving pitcher",
+    "source": "https://goldenmonkeytea.ru/live/wiki/slivniki"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Гундаобэй",
+    "name_zh": "公道杯",
+    "pinyin": "gōngdàobēi",
+    "name_en": "fairness cup",
+    "source": "https://goldenmonkeytea.ru/live/wiki/slivniki"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Чайная фигурка",
+    "name_zh": "茶宠",
+    "pinyin": "cháchǒng",
+    "name_en": "tea pet",
+    "source": "https://goldenmonkeytea.ru/live/wiki/figures"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Исинский чайник из цзыша",
+    "name_zh": "宜兴紫砂壶",
+    "pinyin": "Yíxīng zǐshāhú",
+    "name_en": "Yixing zisha pot",
+    "source": "https://goldenmonkeytea.ru/live/wiki/kettles"
+  },
+  {
+    "kind": "material",
+    "name_ru": "Цзыша",
+    "name_zh": "紫砂",
+    "pinyin": "zǐshā",
+    "name_en": "purple clay",
+    "source": "https://goldenmonkeytea.ru/live/wiki/kettles"
+  },
+  {
+    "kind": "material",
+    "name_ru": "Фарфор",
+    "name_zh": "瓷器",
+    "pinyin": "cíqì",
+    "name_en": "porcelain",
+    "source": "https://goldenmonkeytea.ru/live/wiki/gaivani"
+  },
+  {
+    "kind": "material",
+    "name_ru": "Стекло",
+    "name_zh": "玻璃",
+    "pinyin": "bōli",
+    "name_en": "glass",
+    "source": "https://goldenmonkeytea.ru/live/wiki/slivniki"
+  },
+  {
+    "kind": "leaf",
+    "name_ru": "Чайная почка",
+    "name_zh": "茶芽",
+    "pinyin": "cháyá",
+    "name_en": "tea bud",
+    "source": "https://goldenmonkeytea.ru/product/baj-hao-in-chzhen"
+  },
+  {
+    "kind": "leaf",
+    "name_ru": "Чайный лист",
+    "name_zh": "茶叶",
+    "pinyin": "cháyè",
+    "name_en": "tea leaf",
+    "source": "https://goldenmonkeytea.ru/product/sihu-lunczin"
+  },
+  {
+    "kind": "leaf",
+    "name_ru": "Чайный блин",
+    "name_zh": "饼茶",
+    "pinyin": "bǐngchá",
+    "name_en": "tea cake",
+    "source": "https://goldenmonkeytea.ru/product/shou-mej-so-staryh-derevev-200g"
+  },
+  {
+    "kind": "leaf",
+    "name_ru": "Чайный кирпич",
+    "name_zh": "砖茶",
+    "pinyin": "zhuānchá",
+    "name_en": "tea brick",
+    "source": "https://goldenmonkeytea.ru/product/khunan-khey-cha-ankhua-fu-chzhuan"
+  },
+  {
+    "kind": "utensil",
+    "name_ru": "Чабань",
+    "name_zh": "茶盘",
+    "pinyin": "chápán",
+    "name_en": "tea tray",
+    "source": "https://goldenmonkeytea.ru/live/wiki/figures"
+  },
+  {
+    "kind": "leaf",
+    "name_ru": "Старое дерево",
+    "name_zh": "古树",
+    "pinyin": "gǔshù",
+    "name_en": "ancient tree",
+    "source": "https://goldenmonkeytea.ru/product/shen-s-200-letnego-dereva-iz-siguj-2017g-357g"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Ханчжоу",
+    "name_zh": "杭州",
+    "pinyin": "Hángzhōu",
+    "name_en": "Hangzhou",
+    "source": "https://goldenmonkeytea.ru/product/sihu-lunczin"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Хуаншань",
+    "name_zh": "黄山",
+    "pinyin": "Huángshān",
+    "name_en": "Huangshan City",
+    "source": "https://goldenmonkeytea.ru/product/tovar-62"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Яань",
+    "name_zh": "雅安",
+    "pinyin": "Yǎ’ān",
+    "name_en": "Ya'an",
+    "source": "https://goldenmonkeytea.ru/product/mendin-guan-lu-ferm"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Фудин",
+    "name_zh": "福鼎",
+    "pinyin": "Fúdǐng",
+    "name_en": "Fuding",
+    "source": "https://goldenmonkeytea.ru/product/baj-hao-in-chzhen"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Уишань",
+    "name_zh": "武夷山",
+    "pinyin": "Wǔyíshān",
+    "name_en": "Wuyishan",
+    "source": "https://goldenmonkeytea.ru/product/da-hun-pao-premium"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Аньси",
+    "name_zh": "安溪",
+    "pinyin": "Ānxī",
+    "name_en": "Anxi County",
+    "source": "https://goldenmonkeytea.ru/product/te-guan-in"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Чаочжоу",
+    "name_zh": "潮州",
+    "pinyin": "Cháozhōu",
+    "name_en": "Chaozhou",
+    "source": "https://goldenmonkeytea.ru/product/ya-shi-syan-dan-cun-aromat-utinogo-pometa"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Исин",
+    "name_zh": "宜兴",
+    "pinyin": "Yíxīng",
+    "name_en": "Yixing",
+    "source": "https://goldenmonkeytea.ru/product/isin-khun-cha-fermerskiy"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Фэнцин",
+    "name_zh": "凤庆",
+    "pinyin": "Fèngqìng",
+    "name_en": "Fengqing County",
+    "source": "https://goldenmonkeytea.ru/product/e-shen-baj-cha-iz-fencina"
+  },
+  {
+    "kind": "place",
+    "name_ru": "Учжоу",
+    "name_zh": "梧州",
+    "pinyin": "Wúzhōu",
+    "name_en": "Wuzhou",
+    "source": "https://goldenmonkeytea.ru/product/guansi-lyu-bao-6166-chzhun-cha"
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "tea_id": "xihu-longjing",
+    "method": "standard",
+    "water_ml": 300,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/sihu-lunczin"
+  },
+  {
+    "tea_id": "biluochun",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      80,
+      80
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/bi-lo-chun"
+  },
+  {
+    "tea_id": "emeishan-zhuyeqing",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/emejshan-chzhuecin"
+  },
+  {
+    "tea_id": "anji-baicha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      80,
+      80
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/anczy-baj-cha"
+  },
+  {
+    "tea_id": "mengding-ganlu",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      80,
+      80
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/mendin-guan-lu-ferm"
+  },
+  {
+    "tea_id": "luan-guapian",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      4,
+      4
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/luan-guapian"
+  },
+  {
+    "tea_id": "mengding-queshe",
+    "method": "standard",
+    "water_ml": 200,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/mendin-cjue-she"
+  },
+  {
+    "tea_id": "mengding-huangya",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/mendin-huan-ya"
+  },
+  {
+    "tea_id": "junshan-yinzhen",
+    "method": "standard",
+    "water_ml": 300,
+    "leaf_g": [
+      3,
+      3
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/czjun-shan-in-chzhen"
+  },
+  {
+    "tea_id": "baihao-yinzhen",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/baj-hao-in-chzhen"
+  },
+  {
+    "tea_id": "shoumei",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      6,
+      6
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/shou-mej-so-staryh-derevev-200g"
+  },
+  {
+    "tea_id": "bai-mudan",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/baj-mu-dan-standart"
+  },
+  {
+    "tea_id": "yueguangbai",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/jue-guan-baj-2"
+  },
+  {
+    "tea_id": "gongmei",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      6,
+      6
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/gun-mej-shariki-2019"
+  },
+  {
+    "tea_id": "jin-jun-mei",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/czin-czjun-mej-ferm"
+  },
+  {
+    "tea_id": "dianhong-jinhao",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/czin-hao-dyan-hun-fermerskij"
+  },
+  {
+    "tea_id": "dianhong-daya-jinzhen",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      8,
+      8
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/dyan-hun-da-ya-czin-chzhen"
+  },
+  {
+    "tea_id": "hong-jinluo",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/hun-czin-lo-fermerskij"
+  },
+  {
+    "tea_id": "yingde-hongcha",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      4,
+      4
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/inde-hun-cha-guandunskij-krasnyj-chaj-iz-inde"
+  },
+  {
+    "tea_id": "yixing-hongcha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/isin-khun-cha-fermerskiy"
+  },
+  {
+    "tea_id": "qimen-hongcha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      6,
+      6
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/tsimen-khun-cha-fermerskiy-ot-li-tsan-tin"
+  },
+  {
+    "tea_id": "zhengshan-xiaozhong",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/chzhen-shan-syao-chzhun-fermerskij"
+  },
+  {
+    "tea_id": "dianhong-songzhen",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      4,
+      4
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/dyan-hun-sun-chzhen"
+  },
+  {
+    "tea_id": "xiping-tieguanyin",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/te-guan-in"
+  },
+  {
+    "tea_id": "huangjingui",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      6,
+      6
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/huan-czin-guj"
+  },
+  {
+    "tea_id": "maoxie",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/mao-se"
+  },
+  {
+    "tea_id": "fenghuang-dancong",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/fen-huan-dan-cun"
+  },
+  {
+    "tea_id": "fenghuang-dancong",
+    "method": "chaozhou",
+    "water_ml": 100,
+    "leaf_g": [
+      6,
+      7
+    ],
+    "water_c": [
+      90,
+      95
+    ],
+    "infusion_s": [
+      2,
+      7
+    ],
+    "source": "https://goldenmonkeytea.ru/product/fen-huan-dan-cun"
+  },
+  {
+    "tea_id": "yulanxiang-dancong",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      10,
+      10
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/juj-lan-syan-dan-cun-aromat-magnolii"
+  },
+  {
+    "tea_id": "milanxiang-dancong",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      8,
+      8
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/mi-lan-syan-dan-cun-aromat-medovoj-orhidei"
+  },
+  {
+    "tea_id": "yashixiang-dancong",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      8,
+      8
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ya-shi-syan-dan-cun-aromat-utinogo-pometa"
+  },
+  {
+    "tea_id": "zhilanxiang-dancong",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      10,
+      10
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/chzhi-lan-syan-dan-cun"
+  },
+  {
+    "tea_id": "da-hong-pao",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/da-hun-pao-premium"
+  },
+  {
+    "tea_id": "tie-luohan",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/te-lo-khan"
+  },
+  {
+    "tea_id": "wuyi-queshe",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ui-tsyue-she"
+  },
+  {
+    "tea_id": "wuyi-qilan",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ci-lan"
+  },
+  {
+    "tea_id": "wuyi-rougui",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/zhou-guj"
+  },
+  {
+    "tea_id": "bai-jiguan",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/baj-czy-guan-fermerskij"
+  },
+  {
+    "tea_id": "wuyi-shuixian",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      85,
+      85
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ui-shuj-syan"
+  },
+  {
+    "tea_id": "wuyi-baxian",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      8,
+      8
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ui-ba-syan"
+  },
+  {
+    "tea_id": "bantianyao",
+    "method": "standard",
+    "water_ml": 100,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/ban-tyan-yao"
+  },
+  {
+    "tea_id": "wuyi-jinguanyin",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      7,
+      7
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/tszin-guan-in"
+  },
+  {
+    "tea_id": "ancha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/an-cha-khey-cha-iz-ankhoy"
+  },
+  {
+    "tea_id": "liubaocha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      100,
+      100
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/guansi-lyu-bao-6166-chzhun-cha"
+  },
+  {
+    "tea_id": "anhua-fuzhuan",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      95,
+      95
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/khunan-khey-cha-ankhua-fu-chzhuan"
+  },
+  {
+    "tea_id": "xigui-sheng-puercha",
+    "method": "standard",
+    "water_ml": 150,
+    "leaf_g": [
+      5,
+      5
+    ],
+    "water_c": [
+      90,
+      90
+    ],
+    "infusion_s": null,
+    "source": "https://goldenmonkeytea.ru/product/shen-s-200-letnego-dereva-iz-siguj-2017g-357g"
+  }
+]
