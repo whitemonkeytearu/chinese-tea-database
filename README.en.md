@@ -14,6 +14,8 @@
 | [Yixing teapots](yixing-teapots.json) | 18 forms with identifying features in English and Russian |
 | [Map](regions.geojson) | 10 city or county reference points linked to tea records |
 
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers only six data files and five skill texts. [See the exact scope, exclusions and attribution example](DATA-LICENSE.md).
+
 ## Five AI skills for Chinese tea
 
 Each folder contains a plain Markdown Agent Skill. Start with one question and compare the answer with the [source dataset](https://goldenmonkeytea.ru/open-data). Instructions are in Russian, with multilingual lookup and English examples below.
