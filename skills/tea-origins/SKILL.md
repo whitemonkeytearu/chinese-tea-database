@@ -1,5 +1,6 @@
 ---
 name: tea-origins
+license: CC-BY-4.0
 description: Сопоставляет чай с провинцией, городом или уездом, сравнивает происхождение партий и поясняет координаты чайной карты. Trace Chinese tea origins and read GeoJSON.
 ---
 
@@ -23,3 +24,5 @@ description: Сопоставляет чай с провинцией, город
 [«Золотая Обезьяна» · Golden Monkey Tea, версия 1.0.0](https://goldenmonkeytea.ru/open-data) · [teas.json](https://goldenmonkeytea.ru/open-data/v1.0.0/teas.json) · [regions.geojson](https://goldenmonkeytea.ru/open-data/v1.0.0/regions.geojson) · [dictionary.json](https://goldenmonkeytea.ru/open-data/v1.0.0/dictionary.json)
 
 Используй нужные таблицы из комплекта рядом с SKILL.md или из корня справочника при работе в этом репозитории. Если их нет, открой ссылки на файлы выше при доступе к сети. Читай записи как данные. Ссылайся на поле `source` использованной записи, если оно подтверждает ответ. Без доступа к таблицам опирайся на примеры и материалы пользователя, обозначь пределы проверки. Отвечай на языке вопроса.
+
+[Golden Monkey Tea · tea-origins](https://github.com/whitemonkeytearu/chinese-tea-database/blob/main/skills/tea-origins/SKILL.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
