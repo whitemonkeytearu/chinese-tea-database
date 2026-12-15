@@ -14,6 +14,20 @@
 | [Yixing teapots](yixing-teapots.json) | 18 forms with identifying features in English and Russian |
 | [Map](regions.geojson) | 10 city or county reference points linked to tea records |
 
+## Five AI skills for Chinese tea
+
+Each folder contains a plain Markdown Agent Skill. Start with one question and compare the answer with the [source dataset](https://goldenmonkeytea.ru/open-data). Instructions are in Russian, with multilingual lookup and English examples below.
+
+| Skill | Try asking |
+| --- | --- |
+| [Tea selection](skills/tea-selection/SKILL.md) | Which teas have honey notes with a nutty or floral aroma? |
+| [Brewing](skills/tea-brewing/SKILL.md) | Compare both Feng Huang Dan Cong recipes for a 120 ml gaiwan. |
+| [Tea names](skills/tea-names/SKILL.md) | Does 雀舌 identify a specific tea? |
+| [Origins](skills/tea-origins/SKILL.md) | Which teas share the Hangzhou map point? |
+| [Yixing shapes](skills/yixing-shapes/SKILL.md) | How can I tell Long Dan from Wen Dan in a photo? |
+
+For Codex, copy the chosen folder to `~/.agents/skills/` and start a new session. Try `$tea-brewing` followed by your question. For offline use, place the data files linked in the skill beside its SKILL.md. The skills contain no executable scripts.
+
 ## One tea, two brewing methods
 
 For [Phoenix Dan Cong](https://goldenmonkeytea.ru/product/fen-huan-dan-cun), the standard ratio is 7 g in 150 ml at 85 °C. The Chaozhou method uses 6–7 g in 100 ml at 90–95 °C with 2–7 second infusions. Keep each temperature with its corresponding ratio.
