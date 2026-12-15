@@ -15,11 +15,13 @@ Golden Monkey Tea licenses its rights in the following six data files and five s
 
 ## Тексты навыков / Skill texts
 
-- [skills/tea-brewing/SKILL.md](skills/tea-brewing/SKILL.md)
-- [skills/tea-selection/SKILL.md](skills/tea-selection/SKILL.md)
-- [skills/tea-names/SKILL.md](skills/tea-names/SKILL.md)
-- [skills/tea-origins/SKILL.md](skills/tea-origins/SKILL.md)
-- [skills/yixing-shapes/SKILL.md](skills/yixing-shapes/SKILL.md)
+[Актуальные версии и условия](https://github.com/whitemonkeytearu/chinese-tea-skills) · [Архив пяти текстов до переноса / Previous edition](https://github.com/whitemonkeytearu/chinese-tea-database/tree/3115dc33336fc83492ab7822371635c85ca4a658/skills). Условия CC BY 4.0 сохраняются для ранее опубликованных текстов.
+
+- [skills/tea-brewing/SKILL.md](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-brewing/SKILL.md)
+- [skills/tea-selection/SKILL.md](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-selection/SKILL.md)
+- [skills/tea-names/SKILL.md](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-names/SKILL.md)
+- [skills/tea-origins/SKILL.md](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-origins/SKILL.md)
+- [skills/yixing-shapes/SKILL.md](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/yixing-shapes/SKILL.md)
 
 ## Как указать авторство / Attribution
 
