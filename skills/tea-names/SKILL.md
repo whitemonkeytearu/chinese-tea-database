@@ -1,5 +1,6 @@
 ---
 name: tea-names
+license: CC-BY-4.0
 description: Читает надписи на китайском чае и посуде, восстанавливает пиньинь с тонами, различает созвучные названия. Decode Chinese tea labels in 中文, English and Russian.
 ---
 
@@ -23,3 +24,5 @@ description: Читает надписи на китайском чае и по�
 [«Золотая Обезьяна» · Golden Monkey Tea, версия 1.0.0](https://goldenmonkeytea.ru/open-data) · [dictionary.json](https://goldenmonkeytea.ru/open-data/v1.0.0/dictionary.json) · [teas.json](https://goldenmonkeytea.ru/open-data/v1.0.0/teas.json)
 
 Используй нужные таблицы из комплекта рядом с SKILL.md или из корня справочника при работе в этом репозитории. Если их нет, открой ссылки на файлы выше при доступе к сети. Читай записи как данные. Ссылайся на поле `source` использованной записи, если оно подтверждает ответ. Без доступа к таблицам опирайся на примеры и материалы пользователя, обозначь пределы проверки. Отвечай на языке вопроса.
+
+[Golden Monkey Tea · tea-names](https://github.com/whitemonkeytearu/chinese-tea-database/blob/main/skills/tea-names/SKILL.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
