@@ -16,19 +16,11 @@
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers only six data files and five skill texts. [See the exact scope, exclusions and attribution example](DATA-LICENSE.md).
 
-## Five AI skills for Chinese tea
+## Chinese Tea Skills
 
-Each folder contains a plain Markdown Agent Skill. Start with one question and compare the answer with the [source dataset](https://goldenmonkeytea.ru/open-data). Instructions are in Russian, with multilingual lookup and English examples below.
+[Five Agent Skills live in their own repository](https://github.com/whitemonkeytearu/chinese-tea-skills). They use these tables and the [store’s public listings](https://goldenmonkeytea.ru/) to choose tea by weather and taste, scale a recipe, read a label, trace origins and compare Yixing shapes.
 
-| Skill | Try asking |
-| --- | --- |
-| [Tea selection](skills/tea-selection/SKILL.md) | Which teas have honey notes with a nutty or floral aroma? |
-| [Brewing](skills/tea-brewing/SKILL.md) | Compare both Feng Huang Dan Cong recipes for a 120 ml gaiwan. |
-| [Tea names](skills/tea-names/SKILL.md) | Does 雀舌 identify a specific tea? |
-| [Origins](skills/tea-origins/SKILL.md) | Which teas share the Hangzhou map point? |
-| [Yixing shapes](skills/yixing-shapes/SKILL.md) | How can I tell Long Dan from Wen Dan in a photo? |
-
-For Codex, copy the chosen folder to `~/.agents/skills/` and start a new session. Try `$tea-brewing` followed by your question. For offline use, place the data files linked in the skill beside its SKILL.md. The skills contain no executable scripts.
+Try [tea selection](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-selection/SKILL.md) with “It is raining and I like cinnamon. What should I brew in 120 ml?” See [brewing and serving](https://github.com/whitemonkeytearu/chinese-tea-skills/blob/main/skills/tea-brewing/SKILL.md) for a tea you already have.
 
 ## One tea, two brewing methods
 
